@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/</loc>
+  <lastmod>2025-07-11T21:55:32+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Crypto/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/Blob/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/Clipboard/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/XMLHttpRequest/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/WebSocket/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/fetch/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/FormData/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/Headers/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/Request/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Transfers/Response/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Storage/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Storage/LocalStorage/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Data%20Storage/SessionStorage/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/BaseUIEvent/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/CloseEvent/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/DragEvent/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/Event/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/EventTarget/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/GestureEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/KeyboardEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/MessageEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/PointerEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/ProgressEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Events/ErrorEvent/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/DOMTokenList/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/ClassList/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/AbortController/</loc>
+  <lastmod>2025-07-11T21:55:45+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/AbortSignal/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/alert/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/confirm/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/prompt/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Attr/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/CanvasGradient/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/CanvasRenderingContext2D/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/CharacterData/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Comment/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/CustomElementRegistry/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Document/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/DocumentFragment/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Element/</loc>
+  <lastmod>2025-07-11T21:55:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/HTMLCollection/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/IntersectionObserver/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/IntersectionObserverEntry/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/NamedNodeMap/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Node/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/NodeFilter/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/NodeList/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Path2D/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/ResizeObserver/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/ResizeObserverEntry/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/ResizeObserverSize/</loc>
+  <lastmod>2025-07-11T21:55:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/ShadowRoot/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/Text/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20DOM/TreeWalker/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLAnchorElement/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLBodyElement/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLButtonElement/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLCanvasElement/</loc>
+  <lastmod>2025-07-11T21:55:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLDialogElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLHeadElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLHtmlElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLImageElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLInputElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLLabelElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLLinkElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLMenuElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLMenuItemElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLOptionElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLProgressElement/</loc>
+  <lastmod>2025-07-11T21:55:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLScriptElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLSelectElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLSlotElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLStyleElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLTemplateElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLTextAreaElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLVideoElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/HTML%20Elements/HTMLWebViewElement/</loc>
+  <lastmod>2025-07-11T21:55:50+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/ImageBlob/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Path/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/CountQueuingStrategy/</loc>
+  <lastmod>2025-07-11T21:55:51+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/ReadableStream/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/ReadableStreamDefaultController/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/ReadableStreamDefaultReader/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/TransformStream/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/TransformStreamDefaultController/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/WritableStream/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/WritableStreamDefaultController/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Global%20Members/Streams/WritableStreamDefaultWriter/</loc>
+  <lastmod>2025-07-11T21:55:52+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/fs/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/os/OS/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/EntryPoints/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/EntryPointsError/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/UxpCommandInfo/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/UxpMenuItem/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/UxpMenuItems/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/UxpPanelInfo/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Entry%20Points/UxpPluginInfo/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/localFileSystem/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/Entry/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/EntryMetadata/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/File/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/Folder/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/FileSystemProvider/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/domains/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/types/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/formats/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/modes/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/fileTypes/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Persistent%20File%20Storage/errors/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Plugin%20Manager/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Plugin%20Manager/Plugin/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Plugin%20Manager/PluginManager/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Plugin%20Manager/Script/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Key-Value%20Storage/SecureStorage/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Versions/Versions/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Host%20Information/Host/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/shell/Shell/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/User%20Information/</loc>
+  <lastmod>2025-07-11T21:55:55+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/getting-started/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPMeta/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPFile/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPUtils/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPDateTime/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPConst/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPIterator/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPProperty/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPFileInfo/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/XMP/XMP%20Classes/XMPPacketInfo/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/General/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/General/calc/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/General/variables/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/General/units/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Adjacent%20Sibling%20combinator/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Attribute%20selector/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Child%20combinator/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Class%20selector/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Descendant%20combinator/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/General%20Sibling%20combinator/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Identifier%20selector/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Type%20selector/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Selectors/Universal%20selector/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Media%20Queries/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Media%20Queries/height/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Media%20Queries/prefers-color-scheme/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Media%20Queries/width/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-elements/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-elements/after/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-elements/before/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/active/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/checked/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/defined/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/disabled/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/enabled/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/empty/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/first-child/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/focus/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/hover/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/last-child/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/nth-child/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/nth-last-child/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/nth-last-of-type/</loc>
+  <lastmod>2025-07-11T21:55:34+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/nth-of-type/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/only-child/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Pseudo-classes/root/</loc>
+  <lastmod>2025-07-11T21:55:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/align-content/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/align-items/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/align-self/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background-attachment/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background-color/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background-image/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background-repeat/</loc>
+  <lastmod>2025-07-11T21:55:36+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background-size/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/background/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom-color/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom-left-radius/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom-right-radius/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom-style/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom-width/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-bottom/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-color/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-left-color/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-left-style/</loc>
+  <lastmod>2025-07-11T21:55:37+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-left-width/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-left/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-radius/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-right-color/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-right-style/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-right-width/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-right/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-style/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-top-color/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-top-left-radius/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-top-style/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-top-width/</loc>
+  <lastmod>2025-07-11T21:55:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-top/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/border-width/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/bottom/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/color/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/display/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex-basis/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex-direction/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex-grow/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex-shrink/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex-wrap/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/flex/</loc>
+  <lastmod>2025-07-11T21:55:39+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/font-family/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/font-size/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/font-style/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/font-weight/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/height/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/justify-content/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/left/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/letter-spacing/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/margin-bottom/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/margin-left/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/margin-right/</loc>
+  <lastmod>2025-07-11T21:55:40+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/margin-top/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/margin/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/max-height/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/max-width/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/min-height/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/min-width/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/opacity/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/overflow-x/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/overflow-y/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/overflow/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/padding-bottom/</loc>
+  <lastmod>2025-07-11T21:55:41+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/padding-left/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/padding-right/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/padding-top/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/padding/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/right/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/text-align/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/text-overflow/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/top/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/visibility/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/white-space/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-css/Styles/width/</loc>
+  <lastmod>2025-07-11T21:55:42+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/Unsupported%20Elements/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/Unsupported%20Attributes/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/body/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/head/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/html/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/link/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/script/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/General/style/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/footer/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h1/</loc>
+  <lastmod>2025-07-11T21:55:43+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h2/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h3/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h4/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h5/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/h6/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-html/Hierarchy/hr/</loc>
+  <lastmod>2025-07-11T21:55:44+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/swc/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Typography/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Typography/sp-body/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Typography/sp-detail/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Typography/sp-heading/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Typography/sp-label/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-action-button/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-button/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-checkbox/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-divider/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-dropdown/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-icon/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-link/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-menu/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-menu-item/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-progressbar/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-radio/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-radio-group/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-slider/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-textfield/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/User%20Interface/sp-textarea/</loc>
+  <lastmod>2025-07-11T21:55:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20UXP%20Widgets/Using%20with%20React/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/Spectrum%20to%20SWC%20Mapping/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-spectrum/faqs/</loc>
+  <lastmod>2025-07-11T21:55:59+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/known-issues/</loc>
+  <lastmod>2025-07-11T21:55:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/os/</loc>
+  <lastmod>2025-07-11T21:55:53+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Host%20Information/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Key-Value%20Storage/</loc>
+  <lastmod>2025-07-11T21:55:54+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/Versions/</loc>
+  <lastmod>2025-07-11T21:55:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://developer.adobe.com/photoshop/uxp/2022/uxp-api/reference-js/Modules/uxp/shell/</loc>
+  <lastmod>2025-07-11T21:55:57+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+
+
+</urlset>
